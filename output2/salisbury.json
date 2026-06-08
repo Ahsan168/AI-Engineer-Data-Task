@@ -1,0 +1,91 @@
+{
+  "overview": {
+    "university_name": "Salisbury University",
+    "location": {
+      "city": "Salisbury",
+      "state": "MD",
+      "country": "USA",
+      "postal_code": "21801"
+    },
+    "contact": {
+      "phone": "410-543-6000",
+      "email": "finaid@salisbury.edu"
+    }
+  },
+  "tuition_breakdown": [
+    {
+      "fee_type": "Undergraduate Tuition and Mandatory Fees (Maryland Resident)",
+      "cost": 11466,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Undergraduate Tuition and Mandatory Fees (Out-of-State Resident)",
+      "cost": 23590,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Housing",
+      "cost": 8150,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Food",
+      "cost": 6368,
+      "currency": "USD"
+    }
+  ],
+  "admission_deadlines": [
+    {
+      "deadline_type": "Early Decision",
+      "deadline_date": "November 15",
+      "notes": "First Year"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "January 15",
+      "notes": "Regular Admission Application Priority Date (First Year)"
+    },
+    {
+      "deadline_type": "Transfer Admission",
+      "deadline_date": "December 1",
+      "notes": "Transfer Application Priority Date for Spring"
+    },
+    {
+      "deadline_type": "Transfer Admission",
+      "deadline_date": "March 1",
+      "notes": "Transfer Application Priority Date for Fall"
+    }
+  ],
+  "page_metadata": [
+    {
+      "url": "https://www.salisbury.edu/admissions",
+      "page_title": "Salisbury University Admissions | Salisbury University",
+      "scraped_at": "2026-06-08T19:51:23.597912+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.salisbury.edu/admissions/financial-aid/cost-of-attendance",
+      "page_title": "Salisbury University Cost of Attendance | Salisbury University",
+      "scraped_at": "2026-06-08T19:51:12.631153+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.salisbury.edu/admissions/apply-now.aspx",
+      "page_title": "Apply Now | Salisbury University",
+      "scraped_at": "2026-06-08T19:51:14.394789+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.salisbury.edu/",
+      "page_title": "Salisbury University, Universities in Maryland",
+      "scraped_at": "2026-06-08T19:51:10.996542+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.salisbury.edu/admissions/financial-aid/cost-of-attendance/net-price-calculator.aspx",
+      "page_title": "Net Price Calculator | Salisbury University",
+      "scraped_at": "2026-06-08T19:51:25.880404+00:00",
+      "status_code": "200"
+    }
+  ]
+}

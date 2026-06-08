@@ -1,0 +1,121 @@
+{
+  "overview": {
+    "university_name": "Bucknell University",
+    "location": {
+      "city": "Lewisburg",
+      "state": "PA",
+      "country": "USA",
+      "postal_code": "17837"
+    },
+    "contact": {
+      "phone": "(570) 577-2000",
+      "email": null
+    }
+  },
+  "tuition_breakdown": [
+    {
+      "fee_type": "Housing",
+      "cost": 72600,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Meal Plan",
+      "cost": 11400,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Fees",
+      "cost": 58500,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Fees",
+      "cost": 95648,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Tuition",
+      "cost": 72600,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Housing",
+      "cost": 11400,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Personal Expenses",
+      "cost": 2000,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Fees",
+      "cost": 95580,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Fees",
+      "cost": 81200,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Tuition",
+      "cost": 6600,
+      "currency": "USD"
+    }
+  ],
+  "admission_deadlines": [
+    {
+      "deadline_type": "Early Decision",
+      "deadline_date": "2025-11-01",
+      "notes": "Deadline"
+    },
+    {
+      "deadline_type": "Early Decision",
+      "deadline_date": "2026-01-10",
+      "notes": "Deadline"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-01-10",
+      "notes": "Deadline"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-05-01",
+      "notes": null
+    }
+  ],
+  "page_metadata": [
+    {
+      "url": "https://www.bucknell.edu/admissions-aid/admissions-blog/college-application-checklist",
+      "page_title": "College Application Checklist: How to Prepare for College",
+      "scraped_at": "2026-06-07T18:23:13.406756+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.bucknell.edu/admissions-aid/tuition-fees-financial-aid",
+      "page_title": "Tuition, Fees & Financial Aid",
+      "scraped_at": "2026-06-07T18:23:10.141221+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.bucknell.edu/",
+      "page_title": "Bucknell University | Liberal Arts, Engineering, & Management Colleges",
+      "scraped_at": "2026-06-07T18:23:09.845889+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.bucknell.edu/admissions-aid/admissions-dates-deadlines",
+      "page_title": "Admissions Dates & Deadlines",
+      "scraped_at": "2026-06-07T18:23:10.736237+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.bucknell.edu/admissions-aid/tuition-fees-financial-aid/apply-financial-aid",
+      "page_title": "Applying for Financial Aid at Bucknell | Overview",
+      "scraped_at": "2026-06-07T18:23:13.621989+00:00",
+      "status_code": "200"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "overview": {
+    "university_name": "University of the District of Columbia",
+    "location": {
+      "city": "Washington",
+      "state": "DC",
+      "country": "USA",
+      "postal_code": "20008"
+    },
+    "contact": {
+      "phone": "202-274-5000",
+      "email": null
+    }
+  },
+  "tuition_breakdown": [
+    {
+      "fee_type": "Follett All-Access fee (per credit hour)",
+      "cost": 34,
+      "currency": "USD"
+    }
+  ],
+  "admission_deadlines": [
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-08-01",
+      "notes": "Fall Undergraduate US Students"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-04-30",
+      "notes": "Fall Undergraduate International Students"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-01-01",
+      "notes": "Spring Undergraduate US Students"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-09-01",
+      "notes": "Spring Undergraduate International Students"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-05-01",
+      "notes": "Summer I Undergraduate US Students"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-05-15",
+      "notes": "Summer II Undergraduate US Students"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-03-15",
+      "notes": "Fall Graduate US Students"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-02-15",
+      "notes": "Fall Graduate International Students"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-10-15",
+      "notes": "Spring Graduate US Students"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-09-15",
+      "notes": "Spring Graduate International Students"
+    },
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "2026-04-15",
+      "notes": "Priority Application Deadline for the Ph.D. in Urban Leadership and Entrepreneurship"
+    }
+  ],
+  "page_metadata": [
+    {
+      "url": "https://www.udc.edu/admissions/application-requirements",
+      "page_title": "Application Requirements | Admissions | University of the District of Columbia",
+      "scraped_at": "2026-06-08T19:49:49.183189+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.udc.edu/",
+      "page_title": "University of the District of Columbia, Washington, DC - HBCU, Land-Grant University | University of the District of Columbia",
+      "scraped_at": "2026-06-08T19:49:46.380780+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.udc.edu/financial-aid",
+      "page_title": "Office of Financial Aid | the University of the District of Columbia | University of the District of Columbia",
+      "scraped_at": "2026-06-08T19:49:55.094787+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.udc.edu/financial-aid/cost-of-attendance",
+      "page_title": "Cost of Attendance | Admissions | University of the District of Columbia",
+      "scraped_at": "2026-06-08T19:49:47.780046+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.udc.edu/admissions/admission-deadlines",
+      "page_title": "Admission Deadlines | Admissions | University of the District of Columbia",
+      "scraped_at": "2026-06-08T19:49:49.716340+00:00",
+      "status_code": "200"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "overview": {
+    "university_name": "University of the District of Columbia, Washington, DC",
+    "location": {
+      "city": "Washington",
+      "state": "DC",
+      "country": "USA",
+      "postal_code": "20008"
+    },
+    "contact": {
+      "phone": "(202) 274-5000",
+      "email": null
+    }
+  },
+  "tuition_breakdown": [
+    {
+      "fee_type": "Tuition",
+      "cost": 2808,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Fees",
+      "cost": 7968,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Housing",
+      "cost": 14096,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Books and Supplies",
+      "cost": 3128,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Books and Supplies",
+      "cost": 1149,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Transportation",
+      "cost": 1149,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Transportation",
+      "cost": 1935,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Health Insurance",
+      "cost": 1935,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Health Insurance",
+      "cost": 1593,
+      "currency": "USD"
+    },
+    {
+      "fee_type": "Tuition",
+      "cost": 2310,
+      "currency": "USD"
+    }
+  ],
+  "admission_deadlines": [
+    {
+      "deadline_type": "Regular Decision",
+      "deadline_date": "April 15",
+      "notes": "Priority Application Deadline for the Ph.D. in Urban Leadership and Entrepreneurship is April 15."
+    }
+  ],
+  "page_metadata": [
+    {
+      "url": "https://www.udc.edu/admissions/admission-deadlines",
+      "page_title": "Admission Deadlines | Admissions | University of the District of Columbia",
+      "scraped_at": "2026-06-07T18:23:21.612625+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.udc.edu/",
+      "page_title": "University of the District of Columbia, Washington, DC - HBCU, Land-Grant University | University of the District of Columbia",
+      "scraped_at": "2026-06-07T18:23:15.400038+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.udc.edu/admissions/application-requirements",
+      "page_title": "Application Requirements | Admissions | University of the District of Columbia",
+      "scraped_at": "2026-06-07T18:23:21.159584+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.udc.edu/financial-aid",
+      "page_title": "Office of Financial Aid | the University of the District of Columbia | University of the District of Columbia",
+      "scraped_at": "2026-06-07T18:23:30.118745+00:00",
+      "status_code": "200"
+    },
+    {
+      "url": "https://www.udc.edu/financial-aid/cost-of-attendance",
+      "page_title": "Cost of Attendance | Admissions | University of the District of Columbia",
+      "scraped_at": "2026-06-07T18:23:16.602976+00:00",
+      "status_code": "200"
+    }
+  ]
+}
